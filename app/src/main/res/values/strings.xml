@@ -1,3 +1,32 @@
 <resources>
     <string name="app_name">Workout</string>
+
+    <!-- Input Screen -->
+    <string name="interval_workout">Интервальная тренировка</string>
+    <string name="workout_id">ID тренировки</string>
+    <string name="load">Загрузить</string>
+    <string name="invalid_id">Неверный ID</string>
+    <string name="loading_error">Ошибка загрузки</string>
+    <string name="default_workout_id">68</string>
+
+    <!-- Workout Screen -->
+    <string name="workout">Тренировка</string>
+    <string name="back">Назад</string>
+    <string name="total_time">Общее время: %s</string>
+    <string name="tab_timer">Таймер</string>
+    <string name="tab_map">Карта</string>
+    <string name="press_start">Нажмите Старт</string>
+    <string name="elapsed">Прошло: %s</string>
+    <string name="interval_of">Интервал %1$d из %2$d</string>
+    <string name="workout_finished">Тренировка завершена</string>
+    <string name="time_format">Время: %s</string>
+    <string name="start">Старт</string>
+    <string name="stop">Стоп</string>
+
+    <!-- Service -->
+    <string name="workout_started">Тренировка запущена</string>
+    <string name="waiting">Ожидание</string>
+    <string name="finished">Завершено: %s</string>
+    <string name="channel_name">Тренировка</string>
+    <string name="channel_description">Уведомления о текущей тренировке</string>
 </resources>
